@@ -1,4 +1,4 @@
-# How to cross compile for openwrt :
+# How to cross compile for openwrt
 
 ## Precondition
 
