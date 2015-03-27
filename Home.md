@@ -6,7 +6,7 @@ You need the openwrt cross compilator toolchain (available [here](http://downloa
 
 SFML must have been cross compiled first, following the same method and the resulting .so put in the extlibs folder inside the project folder according to CMakeLists.txt link_directories value.
 
-In order to cross compile SFML for openwrt you need to exclude graphics/windows and audio modules from CMake configuration. At the moment (2015-04) you need to use the following [branch](https://github.com/LaurentGomila/SFML/tree/feature/selective_building) to do so and the -DBUILD_SFML_XXX:BOOL=FALSE option to disable the configuration for the XXX module.
+In order to cross compile SFML for openwrt you need to exclude graphics/windows and audio modules from CMake configuration. At the moment (2015-04) you need to use the following [branch](https://github.com/LaurentGomila/SFML/tree/feature/selective_building) to do so and the -DSFML_BUILD_XXX:BOOL=FALSE option to disable the configuration for the XXX module.
 
 ## Set environment variables
 
