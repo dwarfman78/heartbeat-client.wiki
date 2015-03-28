@@ -1,5 +1,3 @@
-# How to build for Windows with mingw
-
 ## Precondition
 
 SFML must be built on windows with mingw.
