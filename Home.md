@@ -47,7 +47,6 @@ Some directive must be added to CMakeLists.txt
 `
 add_definitions("-D_MSC_VER") #sha256 need this to avoid endian.h include
 
-#if sfml is used statically
 add_definitions("-DSFML_STATIC") 
 
 target_link_libraries(heartbeat_client sfml-network-s)
