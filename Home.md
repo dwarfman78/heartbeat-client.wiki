@@ -33,3 +33,26 @@ you should be good to go now.
 ## Note
 
 At the moment, the toolchain provided by openwrt does not fully support C++11 features, i had to remove the use of the to_string method for instance (replacing it with osstringstream)
+
+# How to build for Windows with mingw
+
+## Precondition
+
+SFML must be built on windows with mingw.
+
+## CMakeLists.txt
+
+Some directive must be added to CMakeLists.txt
+
+`
+add_definitions("-D_MSC_VER") #sha256 need this to avoid endian.h include
+
+#if sfml is used statically
+add_definitions("-DSFML_STATIC") 
+
+target_link_libraries(heartbeat_client sfml-network-s)
+target_link_libraries(heartbeat_client sfml-system-s)
+target_link_libraries(heartbeat_client winmm)
+target_link_libraries(heartbeat_client ws2_32)
+target_link_libraries(heartbeat_client sfml-main)
+`
