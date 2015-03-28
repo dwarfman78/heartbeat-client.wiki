@@ -1,5 +1,3 @@
-# How to cross compile for openwrt
-
 ## Precondition
 
 You need the openwrt cross compilator toolchain (available [here](http://downloads.openwrt.org/) for x86_64 linux)
